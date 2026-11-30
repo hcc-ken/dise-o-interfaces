@@ -1,0 +1,75 @@
+button {
+
+    box-sizing: border-box;
+    width: var(--width);
+    padding: 0.6rem 1.2rem;
+    font-family: 'Oxygen', sans-serif;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--background);
+    color: var(--color);
+    cursor: pointer;
+
+}
+
+button:disabled {
+    
+    background: #DBDBDB;
+    color: #7F7F7F;
+    border: 1px solid #DBDBDB;
+    cursor: not-allowed;
+
+}
+
+/* Button Types, definidas como clases de CSS */
+
+.primary{
+    --background: #E2354D;
+    --color: #FFFFFF;
+    --border: #E2354D;
+    --width: 390px;
+}
+
+.secondary{
+    --background: #FFFFFF;
+    --color: #E2354D;
+    --border: #E2354D;
+    --width: 390px;
+}
+
+.primary-mid-width{
+--width: calc(390px / 2);
+--color: #FFFFFF;
+--background: #E2354D;
+--border: #E2354D;
+}
+
+.secondary-mid-width{
+--width: calc(390px / 2);
+--color: #E2354D;
+--background: #FFFFFF;
+--border: #E2354D;
+}
+
+.close-session-navbar{
+--width: calc(390px / 2);
+--color: #E2354D;
+--background: #FFFFFF;
+--border: #E2354D;
+}
+
+.edit-user-profile{
+--width: 145px;
+--color: #000000;
+--background: transparent;
+--border: none;
+}
+
+.delete-user-profile{
+--width: 145px;
+--color: #E2354D;
+--background: transparent;
+--border: none;
+}
+

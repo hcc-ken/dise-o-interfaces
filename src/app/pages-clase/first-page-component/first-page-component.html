@@ -1,0 +1,37 @@
+<app-sidebar-navbar actionLabel="Sesar cerrión" (actionClick)="onActionClick()"> </app-sidebar-navbar>
+
+<div class="fixed-header">
+    <app-header title="Prueba de titulo" subtitle="Subtitulo de prueba"></app-header>
+</div>
+
+<div class="page-content">
+    <div>
+
+        <h1>First Page Component</h1>
+        <app-button text="Realizar pago" classType="primary" [disabled]="false"
+            (pressed)="onPressed($event)"></app-button>
+
+    </div>
+
+
+    <div>
+
+        <h1>Text input component</h1>
+        <app-text-input [value]="''" placeholder="Introduce un valor" classType="input_default" type="text"
+            [disabled]="false" (valueChange)="onValueChange($event)"></app-text-input>
+
+    </div>
+
+    <div>
+        <h1>Select input component</h1>
+        <app-select-input [options]="countries" [selectedOption]="selectedCountry" classType="select_default"
+            [disabled]="false" (valueChange)="onOptionSelected($event)"></app-select-input>
+    </div>
+
+    <div>
+        <h1>SearchBar Component</h1>
+        <app-searchbar placeholder="Buscar X por nombre..." (searchChange)="onSearchChange($event)">
+
+        </app-searchbar>
+    </div>
+</div>

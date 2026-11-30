@@ -1,0 +1,54 @@
+<aside class="sidebar" aria-label="Navegación principal">
+  <nav class="nav-list">
+    @for (item of navItems; track item.route) {
+      <a
+        class="nav-item"
+        [routerLink]="item.route"
+        routerLinkActive="is-active"
+      >
+        <span class="nav-icon" aria-hidden="true">
+          @switch (item.icon) {
+            @case ('home') {
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M5 9.5V20h14V9.5" />
+                <path d="M10 20v-6h4v6" />
+              </svg>
+            }
+            @case ('calendar') {
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="17" rx="2.5" />
+                <path d="M3 9h18" />
+                <path d="M8 2.5v3" />
+                <path d="M16 2.5v3" />
+              </svg>
+            }
+            @case ('list') {
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="4.5" cy="7" r="1" fill="currentColor" stroke="none" />
+                <circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none" />
+                <circle cx="4.5" cy="17" r="1" fill="currentColor" stroke="none" />
+                <path d="M9 7h11" />
+                <path d="M9 12h11" />
+                <path d="M9 17h11" />
+              </svg>
+            }
+            @case ('user') {
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="7.5" r="3.5" />
+                <path d="M5.5 20a6.5 6.5 0 0 1 13 0" />
+              </svg>
+            }
+          }
+        </span>
+        <span class="nav-label">{{ item.label }}</span>
+      </a>
+    }
+  </nav>
+
+  <div class="sidebar-footer">
+    <button type="button" class="action-btn" (click)="onActionClick()">
+      {{ actionLabel() }}
+    </button>
+  </div>
+</aside>

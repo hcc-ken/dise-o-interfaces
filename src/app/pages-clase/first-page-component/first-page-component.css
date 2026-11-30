@@ -1,0 +1,21 @@
+.page-content {
+    margin-left: 170px;
+    padding-top: 150px; /*Subirlo si el header mide mas de 72px*/
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 148px;
+    right: 0;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.fixed-header app-header {
+    display: block;
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,25 @@
+<div class="searchbar">
+    <input type="text" [placeholder]="placeholder()" [(ngModel)]="searchText" (input)="onInput()" />
+
+    @if (!searchText) {
+
+    <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+
+        <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2" />
+
+        <line x1="16" y1="16" x2="20" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+
+    </svg>
+
+    } @else {
+
+    <button type="button" class="clear-icon" (click)="clearSearch()">
+
+        ✕
+
+    </button>
+
+    }
+
+
+</div>

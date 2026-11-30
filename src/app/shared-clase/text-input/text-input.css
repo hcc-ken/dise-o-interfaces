@@ -1,0 +1,52 @@
+/*Estilo base del input */
+
+input {
+box-sizing: border-box;
+width: --var(width);
+padding: 0.6rem 1.2rem;
+font-size: 16px;
+border-radius: 8px;
+border: 1px solid var(--border);
+background: var (--background);
+color: var(--text);
+transition:
+    border-color 0.2 ease,
+    box-shadow 0.2s ease;
+}
+
+input:focus:not(:disabled) {
+    border-color: var(--border-focus);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(226, 53, 77, 0.15);
+}
+
+input:disabled {
+    background: #DBDBDB;
+    color: #7F7F7F;
+    border: 1px solid #DBDBDB;
+    cursor: not-allowed;
+}
+
+.input_focus{
+    --width: 390px;
+    --background: #FFFFFF;
+    --text: #333333;
+    --border: #e2354d;
+    --border-focus: #E2354D;
+}
+
+.input_error{
+    --width: 390px;
+    --background: #FFFFFF;
+    --text: #e2354d;
+    --border: #e2354d;
+    --border-focus: #E2354D;
+}
+
+.input_default{
+    --width: 390px;
+    --background: #FFFFFF;
+    --text: #333333;
+    --border: #CCCCCC;
+    --border-focus: #E2354D;
+}

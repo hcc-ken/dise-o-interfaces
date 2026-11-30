@@ -1,0 +1,57 @@
+/* Estilo base: lee las variables, no tiene colores fijos */
+select {
+  box-sizing: border-box;
+  width: var(--width);
+  padding: 0.6rem 2.5rem 0.6rem 1.2rem; /* Damos espacio a la derecha para que el texto no pise tu flecha personalizada */
+  font-size: 16px;
+  border-radius: 8px;
+  outline: none;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  /* 1. Ocultamos la flecha nativa del navegador en todos los sistemas */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+  /* 2. Añadimos nuestra propia flecha como un icono SVG de fondo */
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  /* Aquí controlas la posición exacta: 
+     - el '92%' la empuja hacia la derecha 
+     - el 'center' la alinea verticalmente al medio */
+  background-position: right 1rem center; 
+  background-size: 16px;
+}
+
+select:focus:not(:disabled) {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(226, 53, 77, 0.15);
+}
+
+select:disabled {
+  background: #dbdbdb;
+  color: #7f7f7f;
+  border: 1px solid #dbdbdb;
+  cursor: not-allowed;
+}
+
+.select_default {
+    --width: 390px;
+    --background: #FFFFFF;
+    --text: #333333;
+    --border: #CCCCCC;
+    --border-focus: #E2354D;
+
+}
+
+.select_focus {
+    --width: 390px;
+    --background: #FFFFFF;
+    --text: #333333;
+    --border: #E2354D;
+    --border-focus: #E2354D;
+}
